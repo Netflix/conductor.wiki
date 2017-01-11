@@ -8,3 +8,5 @@
 6. Support for feature stacks for better testing feature branches for workers.
 7. Streamlined worker interface (in Java) for property driven configuration. 
 8. Enhancements to the user interface to support new features and minor fixes for usability.
+9. Self-contained docker image with a Conductor server which can be used along with Dynomite & Elasticsearch docker images
+10. Conductor server binaries that can be run as a standalone Java process.
