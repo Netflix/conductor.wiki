@@ -6,5 +6,4 @@
 4. Automatically trigger workflow execution based on a condition such as completion of a specific workflow or a completion of a specific task in another workflow.  (a.k.a. IoC for workflows)
 5. Framework for testing workflows.  Unit testing framework for Task worker development (Java only)
 6. Support for feature stacks for better testing feature branches for workers.
-7. Streamlined worker interface (in Java). 
-7. a) 
+7. Streamlined worker interface (in Java) for property driven configuration. 
