@@ -7,3 +7,4 @@
 5. Framework for testing workflows.  Unit testing framework for Task worker development (Java only)
 6. Support for feature stacks for better testing feature branches for workers.
 7. Streamlined worker interface (in Java) for property driven configuration. 
+8. Enhancements to the user interface to support new features and minor fixes for usability.
