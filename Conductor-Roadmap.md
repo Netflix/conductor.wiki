@@ -1,4 +1,4 @@
-## Roadmap for 2017 Q1.  
+## 2017 Q1.  
 
 * JSON Path based expressions for handling task inputs and workflow outputs (so you can define an input key to a task with a JSON path)
 * Along the same line as above, support for defining more complex task inputs.  e.g.
