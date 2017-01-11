@@ -4,4 +4,5 @@
 2. Along the same line as above, support for defining more complex task inputs.
 3. Ability to capture task execution logs.  Allow storing execution context as well as JSON structured data from task execution - which can be useful for troubleshooting and capturing large amount of task data (which will be unsuitable for passing around as task output)
 4. Automatically trigger workflow execution based on a condition such as completion of a specific workflow or a completion of a specific task in another workflow.  (a.k.a. IoC for workflows)
-5. Framework for testing workflows and support for feature stacks
+5. Framework for testing workflows.  Unit testing framework for Task worker development (Java only)
+6. Support for feature stacks for better testing feature branches for workers.
