@@ -1,4 +1,4 @@
-## 2017 Q1.  
+## 2017 Q1/2.  
 
 1. JSON Path based expressions for handling task inputs and workflow outputs (so you can define an input key to a task with a JSON path)
 2. Along the same line as above, support for defining more complex task inputs.
