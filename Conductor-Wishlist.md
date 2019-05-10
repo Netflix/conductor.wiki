@@ -1,0 +1,37 @@
+# Usability
+
+1. Advanced Eventing with Event Aggregation and Distribution.
+   * The idea is to allow a task to wait for multiple events, or to execute several tasks with one event.
+2. UI Improvements:
+   * Creating Metadata objects from UI.
+   * Support for starting Workflows from UI and other improvements.
+3. New Task types like GOTO, Loop etc.
+4. Support for reusable commonly used tasks like Email, DatabaseQuery etc.
+5. Push based task scheduling interface.
+6. Version control support for workflows.
+7. Validating Task inputKeys and outputKeys.
+8. Mutable Workflow level parameters. 
+    * At the moment, Workflow input parameters are passed at start, and tasks can refer Workflow inputs or upstream Task outputs. But, it would be nice to have Workflow level parameters that tasks can share. For eg: Task_1 can update a global parameter that can be used by Task_2.
+9. Implementing MetadataDAO in Cassandra.
+10. Streamlined worker interface (in Java) for property driven configuration.
+
+# Security
+
+1. Pluggable authentication and authorization.
+
+# Performance & Scalability
+
+1. Provide clean distributed locking implementation supported by [Redlock](https://redis.io/topics/distlock) in Dynomite.
+2. Using above, fix concurrent workflow decide issue, that results in inconsistencies like [759](https://github.com/Netflix/conductor/issues/759).
+3. Revisit decider queue and the need for workflow sweeper, current approach introduces constant load on persistence layer especially where there is large volume of running workflows.
+4. Consider rewriting event handling framework to handle at better scale.
+
+
+# Operability
+1. Kibana dashboard template to get started with Elastic search workflow data.
+2. Admin dashboard in the UI to show the outliers.
+
+# Validations and Testing
+
+1. Dry runs: Ability to evaluate Workflow definition without actually running it.
+
