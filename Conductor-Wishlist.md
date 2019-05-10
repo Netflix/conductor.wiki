@@ -13,7 +13,10 @@
 8. Mutable Workflow level parameters. 
     * At the moment, Workflow input parameters are passed at start, and tasks can refer Workflow inputs or upstream Task outputs. But, it would be nice to have Workflow level parameters that tasks can share. For eg: Task_1 can update a global parameter that can be used by Task_2.
 9. Implementing MetadataDAO in Cassandra.
-10. Streamlined worker interface (in Java) for property driven configuration.
+10. Pluggable Notifications on Task completion.
+11. Python client in Pypi.
+12. Removing Elastic search from critical path.
+13. Streamlined worker interface (in Java) for property driven configuration.
 
 # Security
 
