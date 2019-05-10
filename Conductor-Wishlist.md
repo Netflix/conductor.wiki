@@ -1,3 +1,5 @@
+`Note: If you're interested in contributing to any of the items below, Please open an issue with label:enhancement, and brief description of your approach. Here are the guidelines for [contributions](https://github.com/Netflix/conductor#contributions).`
+
 # Usability
 
 1. Advanced Eventing with Event Aggregation and Distribution.
