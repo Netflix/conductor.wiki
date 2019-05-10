@@ -1,1 +1,1 @@
-* For the documentation visit https://netflix.github.io/conductor/
+* For documentation visit https://netflix.github.io/conductor/
