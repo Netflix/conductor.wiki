@@ -9,14 +9,15 @@
 4. Support for reusable commonly used tasks like Email, DatabaseQuery etc.
 5. Push based task scheduling interface.
 6. Version control support for workflows.
-7. Validating Task inputKeys and outputKeys.
-8. Mutable Workflow level parameters. 
+7. Support for implementing workers with Functions-as-a-Service providers (eg: AWS Lambda).
+8. Validating Task inputKeys and outputKeys.
+9. Mutable Workflow level parameters. 
     * At the moment, Workflow input parameters are passed at start, and tasks can refer Workflow inputs or upstream Task outputs. But, it would be nice to have Workflow level parameters that tasks can share. For eg: Task_1 can update a global parameter that can be used by Task_2.
-9. Implementing MetadataDAO in Cassandra.
-10. Pluggable Notifications on Task completion.
-11. Python client in Pypi.
-12. Removing Elastic search from critical path.
-13. Streamlined worker interface (in Java) for property driven configuration.
+10. Implementing MetadataDAO in Cassandra.
+11. Pluggable Notifications on Task completion.
+12. Python client in Pypi.
+13. Removing Elastic search from critical path.
+14. Streamlined worker interface (in Java) for property driven configuration.
 
 # Security
 
