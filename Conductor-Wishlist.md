@@ -31,6 +31,7 @@
 2. Using above, fix concurrent workflow decide issue, that results in inconsistencies like [759](https://github.com/Netflix/conductor/issues/759).
 3. Revisit decider queue and the need for workflow sweeper, current approach introduces constant load on persistence layer especially where there is large volume of running workflows.
 4. Consider rewriting event handling framework to handle at better scale.
+5. Provide archival service module with default implementation of archiving workflows to elastic search immediately on completion.
 
 
 # Operability
