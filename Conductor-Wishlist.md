@@ -18,8 +18,9 @@
 10. Implementing MetadataDAO in Cassandra.
 11. Pluggable Notifications on Task completion.
 12. Python client in Pypi.
-13. Removing Elastic search from critical path.
-14. Streamlined worker interface (in Java) for property driven configuration.
+13. Streamlined worker interface (in Java) for property driven configuration.
+14. Worker lease extension mechanism - Ability for the workers to continue working on a task beyond configured responseTimeoutSeconds, by renewing their lease time.
+
 
 # Security
 
