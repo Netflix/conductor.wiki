@@ -13,13 +13,15 @@
 * Provide a managed tasks experience
   * Conductor manages the task lifecycle
   * Scaling of resources for such tasks will be handled by Conductor
-  * System will provide pluggable interfaces for integrating with external systems (eg AWS Lambda)
+  * System will provide pluggable interfaces for integrating with external systems such as serverless functions (e.g. AWS Lambda).
 * Deprecate and discontinue support for DynoQueues and Dynomite
   * Implement a Redis based QueueDAO
-  * Full support for all redis configurations
+  * Full support for all Redis configurations
 * Improved developer experience
   * Provide support for debug mode (breakpoints, input/output changes) workflow execution
   * Improved workflow authoring
+  * Workflow as code - allow the developers to implement dynamic workflows with code (Java to start with)
+  * New UI that provides revamped experience for users to configure, manage, monitor and debug workflows, with improved performance and usability.
 * Tenant isolation
   * Noisy neighbors should not affect system SLO
   * Configurable resource limits per tenant
@@ -41,3 +43,4 @@
 ## Testing
 * Workflow dry runs
   * Able to evaluate a workflow definition without running tasks
+* Provide toolings to aid local development and automated testing of workflows and workers
